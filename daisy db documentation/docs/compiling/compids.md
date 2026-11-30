@@ -2,7 +2,7 @@
 
 Once you’ve written your ID, you will need to encode it to its regular alphanumeric form
 (now made of 16 digits). To achieve this, you will need to use a tool that is able to
-convert your string from a format to another. eemorph’s VOCALOID2 Keygen is capable
+convert your string from a format to another. eemorph’s V2 Keygen is capable
 of this, so we will use it for our example.
 
 ![](../assets/original/page-29-img-48.png)
