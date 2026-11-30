@@ -6,6 +6,10 @@ site_author: ヾ(゜Д゜)ノ
 
 extra_css:
   - stylesheets/extra.css
+  
+extra_javascript:
+  - javascripts/wallpaper.js
+  
 theme:
   name: material
   logo: assets/icon.png
