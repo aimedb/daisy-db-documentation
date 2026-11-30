@@ -4,6 +4,8 @@ site_description: >-
   AimeDB | INFO | daisy
 site_author: ヾ(゜Д゜)ノ
 
+extra_css:
+  - stylesheets/extra.css
 theme:
   name: material
   logo: assets/icon.png
@@ -68,8 +70,8 @@ nav:
       - Dictionary & Custom G2PA: workflow/dictionary-g2pa.md
   - Compiling & Packaging:
       - Compiling the Database: compiling/compiling.md
-      - Component IDs & .vvd: compiling/component-ids.md
-      - Editor Import: compiling/editor-import.md
+      - Component IDs & .vvd: compiling/compids.md
+      - Editor Import: compiling/editor.md
       - (Advanced) Registry Editor : compiling/registry.md
   - FAQ: faq.md
   - Resources: resources.md
