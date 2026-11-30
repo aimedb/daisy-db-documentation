@@ -1,8 +1,8 @@
 body {
   background-image:
     linear-gradient(
-      color-mix(in srgb, var(--md-default-bg-color) 60%, transparent),
-      color-mix(in srgb, var(--md-default-bg-color) 60%, transparent)
+      color-mix(in srgb, var(--md-default-bg-color) 75%, transparent),
+      color-mix(in srgb, var(--md-default-bg-color) 75%, transparent)
     ),
     url("../assets/wallpaper.jpg");
   background-size: cover;
