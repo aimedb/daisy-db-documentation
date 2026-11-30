@@ -12,4 +12,4 @@ This page serves as the new home of the Daisy voice database document, which was
     This document is actively receiving updates, corrections and information
     additions. 
 
-Managed, written by: ヾ(゜Д゜)ノ
+Management, writing, wallpaper illust. : ヾ(゜Д゜)ノ
