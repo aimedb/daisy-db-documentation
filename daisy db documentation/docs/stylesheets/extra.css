@@ -1,10 +1,17 @@
+html {
+  --wallpaper: url("../assets/wallpaper.jpg");
+}
+html[data-wallpaper="mobile"] {
+  --wallpaper: url("../assets/wallpaper02.jpg");
+}
+
 body {
   background-image:
     linear-gradient(
       color-mix(in srgb, var(--md-default-bg-color) 75%, transparent),
       color-mix(in srgb, var(--md-default-bg-color) 75%, transparent)
     ),
-    url("../assets/wallpaper.jpg");
+    var(--wallpaper);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
