@@ -167,3 +167,9 @@ Please always ensure to always update your Database after making corrections via
     atabase when making edits, corrections, or adjustments of any sort. Of course,
     you can add them back after you’re done. Not doing so can result in irreparable
     errors.
+
+!!! danger "Author's note"
+    **※ Bonus Tip :**
+    Are you familiar with forced aligners, as well as using them ? You may be
+    interested in trying out [openvpi's TIFA](https://github.com/openvpi/TIFA) to make this part of
+    the process easier for you.
