@@ -20,7 +20,7 @@ body {
 
 .md-footer,
 .md-footer-meta {
-  background-color: color-mix(in srgb, var(--md-footer-bg-color) 50%, transparent);
+  background-color: color-mix(in srgb, var(--md-footer-bg-color) 30%, transparent);
 }
 
 .md-typeset table:not([class]) {
