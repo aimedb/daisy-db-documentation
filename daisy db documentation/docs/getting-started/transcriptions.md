@@ -83,7 +83,3 @@ work in x-sampa, though the rules generally stay the same.
     harsh sounds when playing a voicebank in the Editor. An empty transition
     means an empty gap in your voicebank. Always ensure you have all needed phonetic
     transitions for the best results.
-
-    For a quicker workaround you can use the AutoTrans tools listed in ‘Resources’,
-    however please always carefully revise and correct your transcriptions if it is the case.
-
