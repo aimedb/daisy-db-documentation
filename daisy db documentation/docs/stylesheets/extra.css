@@ -23,6 +23,12 @@ body {
   background-color: color-mix(in srgb, var(--md-footer-bg-color) 30%, transparent);
 }
 
+.md-nav .md-nav__title,
+.md-nav--secondary .md-nav__title {
+  background: color-mix(in srgb, var(--md-default-bg-color, #111) 50%, transparent) !important;
+  box-shadow: none !important;
+}
+
 .md-typeset table:not([class]) {
   background-color: color-mix(in srgb, var(--md-default-bg-color) 40%, transparent);
 }
