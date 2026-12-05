@@ -30,7 +30,7 @@ Thank you for your work !
 === "Portuguese"
 
     By **Bread** —
-    [To the translation (PDF)](https://cdn.discordapp.com/attachments/1304212635138527323/1505378294038663329/Vocaloid_Singing_Database_-_Tutorial_em_PT-BR_V4.pdf?ex=6ab91709&is=6ab7c589&hm=c88870349fdb7430ec9914e71bc44b32e57708e486037a70a4baf854be5bc659&)
+    [To the translation (PDF)](https://cdn.discordapp.com/attachments/1304212635138527323/1505378294038663329/Vocaloid_Singing_Database_-_Tutorial_em_PT-BR_V4.pdf?ex=6b156009&is=6b140e89&hm=bc87c8c1959678db06a824db888459f1a288d68591edb43991f72abe76fccad7&)
 
 === "Korean"
 
